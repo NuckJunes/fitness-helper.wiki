@@ -1,3 +1,3 @@
-# DTO's
-
 ### ProfileRequestDTO
+* username: String
+* password: String
