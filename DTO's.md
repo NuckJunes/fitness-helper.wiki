@@ -6,7 +6,7 @@
 * id: int
 * username: String
 
-### WorkoutResponseDTO
+### WorkoutDTO
 * name: String
 * muscle_group: String
 * time: Interval
