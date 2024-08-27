@@ -11,7 +11,7 @@
 * muscle_group: String
 * time: Interval
 * imageUrl: String
-* exercises: List\<ExerciseResponseDTO\>
+* exercises: List\<ExerciseDTO\>
 
 ### All_Exercise_DTO
 * name: String
