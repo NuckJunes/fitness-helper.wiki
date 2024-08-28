@@ -24,3 +24,14 @@
 * reps: int
 * image: String
 * All_Exercise: All_Exercise_DTO
+
+### PantryDTO
+* amount: double
+* measurement: String
+* All_Food: All_Food_DTO
+
+### All_Food_DTO
+* name: String
+* description: String
+* type: String
+* image: String
