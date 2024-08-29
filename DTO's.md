@@ -35,3 +35,15 @@
 * description: String
 * type: String
 * image: String
+
+### RecipeDTO
+* name: String
+* course: String
+* instructions: List<String>
+* ingredients: List<IngredientDTO>
+* image: String
+
+### IngredientDTO
+* amount: double
+* measurement: String
+* All_Food: All_Food_DTO
