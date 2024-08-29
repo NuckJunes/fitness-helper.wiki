@@ -8,3 +8,5 @@
 * Body: WorkoutDTO
 * Response: WorkoutDTO
 
+### PATCH /Workout/{profile}/
+* Updates a workout with new information
