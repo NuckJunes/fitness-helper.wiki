@@ -45,7 +45,7 @@
 * All_Food: All_Food_DTO
 
 ### GroceryDTO
-* Grocieries: List<PantryRequestDTO>
+* Grocieries: List\<PantryRequestDTO\>
 
 ### All_Food_DTO
 * name: String
