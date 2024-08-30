@@ -6,7 +6,15 @@
 * id: int
 * username: String
 
-### WorkoutDTO
+### WorkoutRequestDTO
+* name: String
+* muscle_group: String
+* time: Interval
+* imageUrl: String
+* exercises: List\<ExerciseDTO\>
+
+### WorkoutResponseDTO
+* id: int
 * name: String
 * muscle_group: String
 * time: Interval
@@ -25,7 +33,13 @@
 * image: String
 * All_Exercise: All_Exercise_DTO
 
-### PantryDTO
+### PantryRequestDTO
+* amount: double
+* measurement: String
+* All_Food: All_Food_DTO
+
+### PantryResponseDTO
+* id: int
 * amount: double
 * measurement: String
 * All_Food: All_Food_DTO
@@ -36,14 +50,28 @@
 * type: String
 * image: String
 
-### RecipeDTO
+### RecipeRequestDTO
 * name: String
 * course: String
 * instructions: List<String>
 * ingredients: List<IngredientDTO>
 * image: String
 
-### IngredientDTO
+### RecipeResponseDTO
+* id: int
+* name: String
+* course: String
+* instructions: List<String>
+* ingredients: List<IngredientDTO>
+* image: String
+
+### IngredientRequestDTO
+* amount: double
+* measurement: String
+* All_Food: All_Food_DTO
+
+### IngredientResponseDTO
+* id: int
 * amount: double
 * measurement: String
 * All_Food: All_Food_DTO
