@@ -23,12 +23,49 @@
 * Body:
 * Response: All_ExerciseDTO
 
-### POST /All_Exercises
-* Adds a workout to the all_exercises table
-* Body: All_ExerciseDTO
-* Response: All_ExerciseDTO
-
-### DELETE /All_Exercises/{All_ExerciseID}
-* Deletes the exercise from the all_exercises table
+### GET /Pantry
+* Retrieve all food items in the pantry
 * Body: 
+* Response: PantryResponseDTO
+
+### POST /Pantry/{profileID}
+* Add a new pantry item to the pantry table
+* Body: PantryRequestDTO
+* Response: PantryResponseDTO
+
+### PATCH /Pantry/{pantryID}
+* Edits the current pantry entry with new values
+* Body: PantryRequestDTO
+* Response: PantryResponseDTO
+
+### DELETE /Pantry/{pantryID}
+* Deletes the current pantry item
+* Body: 
+* Response: 
+
+### PATCH /Grocery
+
+### GET /All_Food
+* Retrieves all rows in the all_food table
+* Body: 
+* Response: All_Food_DTO
+
+### GET /Recipe/{profileID}
+* Retrieves all recipes associated with the profile id
+* Body: 
+* Response: RecipeResponseDTO
+
+### POST /Recipe/{profileID}
+* Adds a new recipe to the given profile
+* Body: RecipeRequestDTO
+* Response: RecipeResponseDTO
+
+### PATCH /Recipe/{recipeID}
+* Edits the current recipe with new values
+* Body: RecipeRequestDTO
+* Response: RecipeResponseDTO
+
+### DELETE /Recipe/{recipeID}
+* Deletes the recipe from the table
+* Body:
 * Response: 
