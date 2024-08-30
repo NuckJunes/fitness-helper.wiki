@@ -44,6 +44,9 @@
 * measurement: String
 * All_Food: All_Food_DTO
 
+### GroceryDTO
+* Grocieries: List<PantryRequestDTO>
+
 ### All_Food_DTO
 * name: String
 * description: String
