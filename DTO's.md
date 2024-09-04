@@ -9,7 +9,7 @@
 ### WorkoutRequestDTO
 * name: String
 * muscle_group: String
-* time: Interval
+* time_minutes: int
 * imageUrl: String
 * exercises: List\<ExerciseDTO\>
 
@@ -17,7 +17,7 @@
 * id: int
 * name: String
 * muscle_group: String
-* time: Interval
+* time_minutes: int
 * imageUrl: String
 * exercises: List\<ExerciseDTO\>
 
@@ -28,7 +28,7 @@
 
 ### ExerciseDTO
 * weight: double
-* time: interval
+* time_seconds: int
 * reps: int
 * image: String
 * All_Exercise: All_Exercise_DTO
