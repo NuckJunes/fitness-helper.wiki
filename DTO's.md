@@ -3,7 +3,7 @@
 * password: String
 
 ### ProfileResponseDTO
-* id: int
+* id: long
 * username: String
 
 ### WorkoutRequestDTO
@@ -14,7 +14,7 @@
 * exercises: List\<ExerciseDTO\>
 
 ### WorkoutResponseDTO
-* id: int
+* id: long
 * name: String
 * muscle_group: String
 * time_minutes: int
@@ -39,7 +39,7 @@
 * All_Food: All_Food_DTO
 
 ### PantryResponseDTO
-* id: int
+* id: long
 * amount: double
 * measurement: String
 * All_Food: All_Food_DTO
@@ -56,16 +56,16 @@
 ### RecipeRequestDTO
 * name: String
 * course: String
-* instructions: List<String>
-* ingredients: List<IngredientDTO>
+* instructions: List\<String\>
+* ingredients: List\<IngredientDTO\>
 * image: String
 
 ### RecipeResponseDTO
-* id: int
+* id: long
 * name: String
 * course: String
-* instructions: List<String>
-* ingredients: List<IngredientDTO>
+* instructions: List\<String\>
+* ingredients: List\<IngredientDTO\>
 * image: String
 
 ### IngredientRequestDTO
@@ -74,7 +74,7 @@
 * All_Food: All_Food_DTO
 
 ### IngredientResponseDTO
-* id: int
+* id: long
 * amount: double
 * measurement: String
 * All_Food: All_Food_DTO
