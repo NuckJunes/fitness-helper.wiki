@@ -1,3 +1,8 @@
+### POST /Login
+* Logs the user into the system
+* Body: ProfileRequestDTO
+* Response: ProfileResponseDTO
+
 ### GET /Workout/{profileID}/
 * Retrieves all workouts associated with the profile ID.
 * Body: 
