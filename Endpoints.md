@@ -44,6 +44,9 @@
 * Response: 
 
 ### PATCH /Grocery
+* Adds selected grocery items to the pantry
+* Body: GroceryDTO
+* Response: 
 
 ### GET /All_Food
 * Retrieves all rows in the all_food table
