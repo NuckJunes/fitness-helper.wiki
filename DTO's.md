@@ -31,6 +31,7 @@
 * time_seconds: int
 * reps: int
 * image: String
+* Workout: WorkoutResponseDTO
 * All_Exercise: All_Exercise_DTO
 
 ### PantryRequestDTO
