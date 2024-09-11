@@ -23,10 +23,15 @@
 * Body: 
 * Response: 
 
-### GET /All_Exercises
+### GET /All/Exercises
 * Retrieves all possible exercises
 * Body:
 * Response: All_ExerciseDTO
+
+### GET /All/Food
+* Retrieves all rows in the all_food table
+* Body: 
+* Response: All_Food_DTO
 
 ### GET /Pantry
 * Retrieve all food items in the pantry
@@ -52,11 +57,6 @@
 * Adds selected grocery items to the pantry
 * Body: GroceryDTO
 * Response: 
-
-### GET /All_Food
-* Retrieves all rows in the all_food table
-* Body: 
-* Response: All_Food_DTO
 
 ### GET /Recipe/{profileID}
 * Retrieves all recipes associated with the profile id
