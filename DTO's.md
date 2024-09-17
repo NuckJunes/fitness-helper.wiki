@@ -27,6 +27,7 @@
 * description: String
 
 ### ExerciseDTO
+* id: long
 * weight: double
 * time_seconds: int
 * reps: int
