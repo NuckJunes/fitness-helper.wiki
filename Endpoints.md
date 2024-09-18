@@ -33,7 +33,7 @@
 * Body: 
 * Response: All_Food_DTO
 
-### GET /Pantry
+### GET /Pantry/{profileID}
 * Retrieve all food items in the pantry
 * Body: 
 * Response: PantryResponseDTO
